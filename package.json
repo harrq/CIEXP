@@ -2,9 +2,9 @@
   "name": "ciexp",
   "version": "1.0.0",
   "main": "power.test.js",
- "scripts": {
-    "test": "node ./node_modules/jest/bin/jest.js"
-},
+  "scripts": {
+    "test": "jest"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/harrq/CIEXP.git"
