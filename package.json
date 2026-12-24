@@ -1,0 +1,23 @@
+{
+  "name": "ciexp",
+  "version": "1.0.0",
+  "main": "power.test.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harrq/CIEXP.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/harrq/CIEXP/issues"
+  },
+  "homepage": "https://github.com/harrq/CIEXP#readme",
+  "description": "",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
